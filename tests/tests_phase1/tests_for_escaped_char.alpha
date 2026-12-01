@@ -1,0 +1,12 @@
+"this is a string
+\n -> \ n
+\t -> \ t
+\\ -> \
+\" -> \" \\gia na min teliossei
+\' -> '
+\b -> \ b
+\r -> \ r
+\f -> \ f
+\a -> \ a
+\v -> \ v
+"

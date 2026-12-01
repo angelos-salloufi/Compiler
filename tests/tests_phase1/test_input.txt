@@ -1,0 +1,21 @@
+
+
+"blai \n bla\bb]a"
+//This is a comment
+int variable = 10;
+char* string = "Hell
+o World!";
+float x = 3.14;
+
+//Another comment
+int another_variable = 42;
+
+//only comments test!
+
+/*mult
+il
+ine*/
+
+_id
+
+thisisidentifier
