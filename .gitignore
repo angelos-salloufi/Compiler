@@ -1,0 +1,14 @@
+.DS_Store
+*.o
+*.exe
+*.abc
+*.tcode
+quads.txt
+
+/phase*/al
+/phase4and5/avm
+/phase*/scanner.c
+/phase*/scanner.cpp
+/phase*/parser.c
+/phase*/parser.cpp
+/phase*/parser.h
